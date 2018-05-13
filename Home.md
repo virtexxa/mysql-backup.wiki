@@ -1,4 +1,8 @@
-## mysql-backup!
+## mysql-backup
+
+### db_backup_runner.pl
+
+A simple way to create (and delete) backups for different databases on your mysql server.
 
 If you operate database servers for your own or for customers you often need to backup databases.
 Once if you customers are having more databases, they want to keep backups of different databases for different periods and want to execute backups at different times.
